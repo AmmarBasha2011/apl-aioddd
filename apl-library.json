@@ -1,20 +1,20 @@
 {
-  "name": "aioddd",
-  "package": "aioddd",
-  "version": "1.0.0",
-  "title": "مكتبة aioddd — مكتبة aioddd للغة APL للغة APL",
-  "description": "مكتبة aioddd للغة APL. كلمات عربية للغة APL تلف حزمة aioddd.",
-  "entry": "aioddd_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aioddd"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aioddd"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aioddd"
+ "name": "aioddd",
+ "package": "aioddd",
+ "version": "1.0.0",
+ "title": "مكتبة aioddd للغة APL",
+ "description": "مكتبة aioddd للغة APL. كلمات عربية للغة APL تلف حزمة aioddd.",
+ "entry": "aioddd_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aioddd"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aioddd"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aioddd"
 }
