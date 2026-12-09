@@ -3,7 +3,7 @@
  "package": "aioddd",
  "version": "1.0.0",
  "title": "مكتبة aioddd للغة APL",
- "description": "مكتبة aioddd للغة APL. كلمات عربية للغة APL تلف حزمة aioddd.",
+ "description": "أدوات Domain-Driven Design غير متزامنة بأسماء عربية: الجذور التجميعية وتسجيل أحداثها.",
  "entry": "aioddd_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
